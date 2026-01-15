@@ -1,0 +1,11 @@
+{
+  "jack": {
+    "pass": "jack123"
+  },
+  "biz": {
+    "pass": "biz123"
+  },
+  "you": {
+    "pass": "you123"
+  }
+}
