@@ -1,4 +1,3 @@
-
 <?php
 session_start();
 $u=json_decode(file_get_contents("users.json"),true);

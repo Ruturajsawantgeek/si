@@ -1,13 +1,356 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    background-color: #fff;
+    margin: 0;
+    padding: 0;
+}
 
-body{font-family:Arial,Helvetica,sans-serif;font-size:13px}
-.container{width:760px;margin:auto}
-header{padding:5px 0}
-.logo{font-size:28px;color:#0a0;font-weight:bold}
-.columns{display:flex;gap:20px}
-.left{width:70%}
-.right{width:30%}
-.post{border-bottom:1px solid #ccc;padding:6px 0}
-.user{color:#00f;font-weight:bold}
-.time{color:#666;font-size:11px}
-textarea{width:100%;height:55px}
-button{margin-top:4px}
+.container {
+    width: 850px;
+    margin: 20px auto;
+}
+
+header {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    height: 60px;
+}
+
+/* Friends Section */
+.friends-section {
+    margin-top: 20px;
+    font-size: 11px;
+    line-height: 1.4;
+}
+.friends-section h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.friends-section h3 .add-more {
+    color: #00f;
+    text-decoration: none;
+}
+.waiting-box {
+    background-color: #fff0f0;
+    border: 1px solid #ccc;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+.waiting-header {
+    font-size: 10px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+}
+.waiting-item, .fav-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 3px;
+    padding-left: 15px;
+}
+.user-link {
+    color: #00f;
+    text-decoration: none;
+    font-size: 13px;
+}
+.user-link.bold {
+    font-weight: bold;
+}
+.cancel {
+    color: #999;
+    cursor: pointer;
+}
+.tiny-pfp {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #ccc;
+}
+.friends-tip {
+    margin: 10px 0;
+    color: #333;
+}
+.star {
+    color: #f1c40f;
+    font-size: 14px;
+}
+
+nav {
+    font-size: 16px;
+    color: #666;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-top: 1px solid #eee;
+}
+
+.logo-nav img {
+    height: 50px;
+}
+
+.header-search input {
+    font-size: 12px;
+    padding: 3px 8px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    width: 150px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #00f;
+    padding: 5px 15px;
+    border: 1px solid transparent;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.columns {
+    display: flex;
+    gap: 40px;
+}
+
+.left {
+    flex: 1;
+}
+
+.right {
+    width: 250px;
+}
+
+.section-title {
+    font-size: 22px;
+    margin: 0 0 15px 0;
+}
+
+.section-title .sub {
+    font-size: 12px;
+    color: #666;
+    font-weight: normal;
+}
+
+.feed {
+    border-top: 1px solid #eee;
+}
+
+.post {
+    display: flex;
+    gap: 15px;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.post:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.pfp img {
+    width: 48px;
+    height: 48px;
+    border: 1px solid #ccc;
+    padding: 2px;
+}
+
+.post-content {
+    flex: 1;
+}
+
+.post-content .user {
+    color: #00f;
+    font-weight: bold;
+    font-size: 14px;
+    margin-right: 5px;
+}
+
+.post-content .text {
+    display: inline;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.post-content .time {
+    color: #999;
+    font-size: 11px;
+    margin-left: 5px;
+}
+
+.post-content .delete {
+    color: red;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Sidebar */
+h3 {
+    font-size: 16px;
+    margin: 0 0 10px 0;
+}
+
+.login-section, .post-section {
+    background: #f4f4f4;
+    padding: 15px;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+.login-section input {
+    width: 90%;
+    margin-bottom: 10px;
+    padding: 5px;
+}
+
+.post-section button, .login-section button {
+    background: #eee;
+    border: 1px solid #999;
+    padding: 5px 15px;
+    cursor: pointer;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.char-count {
+    text-align: right;
+    font-size: 11px;
+    color: #666;
+    margin-top: 5px;
+}
+
+.sidebar-info {
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.sidebar-info h4 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.sidebar-info .off {
+    color: red;
+    font-weight: bold;
+}
+
+/* Friends Section */
+.friends-section {
+    margin-top: 20px;
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.friends-section h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.friends-section h3 .add-more {
+    color: #00f;
+    text-decoration: none;
+}
+
+.waiting-box {
+    background-color: #fff0f0;
+    border: 1px solid #ccc;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+.waiting-header {
+    font-size: 10px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.waiting-item, .fav-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 3px;
+    padding-left: 15px;
+}
+
+.user-link {
+    color: #00f;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.user-link.bold {
+    font-weight: bold;
+}
+
+.cancel {
+    color: #999;
+    cursor: pointer;
+}
+
+.tiny-pfp {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #ccc;
+}
+
+.friends-tip {
+    margin: 10px 0;
+    color: #333;
+}
+
+.star {
+    color: #f1c40f;
+    font-size: 14px;
+}
+
+/* WYSIWYG Adjustments */
+.ql-container.ql-snow {
+    border: 2px inset #999;
+    background: white;
+    box-shadow: inset 1px 1px 2px rgba(0,0,0,0.1);
+}
+.ql-toolbar.ql-snow {
+    border: 2px outset #ccc;
+    border-bottom: none;
+    background: linear-gradient(to bottom, #f0f0f0, #dcdcdc);
+    padding: 2px;
+}
+.ql-snow .ql-stroke {
+    stroke: #333;
+}
+.ql-snow .ql-fill {
+    fill: #333;
+}
+.ql-editor {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+}
+button[type="submit"] {
+    background: linear-gradient(to bottom, #eee, #ccc);
+    border: 2px outset #999;
+    padding: 4px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+    color: #333;
+    margin-top: 10px;
+}
+button[type="submit"]:active {
+    border-style: inset;
+}

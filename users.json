@@ -1,11 +1,22 @@
 {
-  "jack": {
-    "pass": "jack123"
-  },
-  "biz": {
-    "pass": "biz123"
-  },
-  "you": {
-    "pass": "you123"
-  }
+    "herbie": {
+        "pass": "1234",
+        "pfp": "",
+        "bio": ""
+    },
+    "mudman": {
+        "pass": "mudman",
+        "pfp": "",
+        "bio": ""
+    },
+    "poly": {
+        "pass": "poly123",
+        "pfp": "",
+        "bio": ""
+    },
+    "vee": {
+        "pass": "415804",
+        "pfp": "https:\/\/i.pinimg.com\/736x\/96\/58\/ed\/9658ed49df3dfc15bc49c415bd72a942.jpg",
+        "bio": "meow"
+    }
 }
